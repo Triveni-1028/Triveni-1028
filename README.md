@@ -20,10 +20,10 @@ Technical Skills
 
 📂 Projects
 
-- Credit Card Fraud Detection System** – Machine learning project for identifying potentially fraudulent transactions.
-- Sales Data Analysis Dashboard** – Data analysis and visualisation using Power BI.
-- Emergency Response Management System** – Academic project involving microservices and DevOps tools.
-- Online Food Ordering System** – Academic project involving application development and deployment.
+- Credit Card Fraud Detection System – Machine learning project for identifying potentially fraudulent transactions.
+- Sales Data Analysis Dashboard – Data analysis and visualisation using Power BI.
+- Emergency Response Management System – Academic project involving microservices and DevOps tools.
+- Online Food Ordering System – Academic project involving application development and deployment.
 
 📫 Connect With Me
 
